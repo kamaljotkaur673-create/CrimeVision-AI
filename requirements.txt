@@ -1,0 +1,5 @@
+flask
+groq
+opencv-python-headless
+python-dotenv
+gunicorn
